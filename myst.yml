@@ -7,7 +7,7 @@ project:
     - Thumbs.db
     - .DS_Store
     - '*.ipynb_checkpoints'
-  github: phaustin
+  github: https://github.com/spatial-primate/a405
   toc:
     - file: index.md
     - title: Background material
@@ -29,6 +29,7 @@ project:
         - file: week_notes.md
 site:
   options:
+    baseurl: /a405/
     folders: true
     hide_branding: true
   template: book-theme

@@ -28,7 +28,7 @@ parse:
     - html_image
 
 repository:
-  url: https://github.com/phaustin/a405
+  url: https://github.com/spatial-primate/a405/tree/jb2
   branch: master
   path_to_book: .
 
